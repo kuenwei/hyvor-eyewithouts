@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T19:50:15+08:00",
- "count": 290,
+ "generatedAt": "2026-12-24T20:03:52+08:00",
+ "count": 292,
  "books": [
   {
    "title": "錢買不到的東西",
@@ -3824,6 +3824,36 @@
    "format": "paper",
    "platform": "",
    "cover": "https://www.crown.com.tw/images/large/425115.jpg",
+   "readingStatus": "",
+   "progressPercent": null
+  },
+  {
+   "title": "改變你想法的101篇文章",
+   "subtitle": "101 Essays That Will Change The Way You Think",
+   "author": "布莉安娜．魏斯特",
+   "translator": "朱浩一",
+   "publisher": "大田出版",
+   "publishDate": "2025-08-01",
+   "isbn": "9789861798882",
+   "category": "心理",
+   "format": "paper",
+   "platform": "",
+   "cover": "https://cdnec.sanmin.com.tw/product_images/986/986179888.jpg",
+   "readingStatus": "",
+   "progressPercent": null
+  },
+  {
+   "title": "台灣經濟四百年",
+   "subtitle": "A 400-year history of Taiwanese economy",
+   "author": "吳聰敏",
+   "translator": "",
+   "publisher": "春山出版",
+   "publishDate": "2023-02-21",
+   "isbn": "9786267236123",
+   "category": "財經投資",
+   "format": "paper",
+   "platform": "",
+   "cover": "https://cdnec.sanmin.com.tw/product_images/626/626723612.jpg",
    "readingStatus": "",
    "progressPercent": null
   },
