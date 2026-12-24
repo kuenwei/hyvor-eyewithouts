@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T20:03:52+08:00",
+ "generatedAt": "2026-12-24T21:41:40+08:00",
  "count": 292,
  "books": [
   {
@@ -15,7 +15,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/986/986134196.jpg",
    "readingStatus": "reading",
-   "progressPercent": 64.0
+   "progressPercent": 64
   },
   {
    "title": "Learn Better學得更好",
@@ -30,7 +30,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/986/986175514.jpg",
    "readingStatus": "reading",
-   "progressPercent": 42.0
+   "progressPercent": 42
   },
   {
    "title": "鏡子練習:21天創造生命的奇蹟",
@@ -45,7 +45,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/986/986175469.jpg",
    "readingStatus": "reading",
-   "progressPercent": 41.0
+   "progressPercent": 41
   },
   {
    "title": "書呆與阿宅",
@@ -60,7 +60,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/986/986248748.jpg",
    "readingStatus": "reading",
-   "progressPercent": 37.0
+   "progressPercent": 37
   },
   {
    "title": "調香手記:55種天然香料萃取實錄",
@@ -75,7 +75,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/626/626707419.jpg",
    "readingStatus": "reading",
-   "progressPercent": 26.0
+   "progressPercent": 26
   },
   {
    "title": "個人儀式的力量:用微小而深刻的奇蹟習慣,在混亂中安頓身心",
@@ -90,7 +90,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/986/986507626.jpg",
    "readingStatus": "reading",
-   "progressPercent": 24.0
+   "progressPercent": 24
   },
   {
    "title": "失控的同理心:道德判斷的偏誤與理性思考的價值",
@@ -105,7 +105,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/986/986477303.jpg",
    "readingStatus": "reading",
-   "progressPercent": 22.0
+   "progressPercent": 22
   },
   {
    "title": "跟錢好好相處(修訂版):幸福的關鍵,是找到金錢與人生的平衡點",
@@ -120,7 +120,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/626/626725278.jpg",
    "readingStatus": "reading",
-   "progressPercent": 10.0
+   "progressPercent": 10
   },
   {
    "title": "每個器官都在訴說愛：最撩心的解剖學",
@@ -135,7 +135,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/986/986137348.jpg",
    "readingStatus": "reading",
-   "progressPercent": 8.0
+   "progressPercent": 8
   },
   {
    "title": "情緒排毒",
@@ -150,7 +150,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/986/986942770.jpg",
    "readingStatus": "reading",
-   "progressPercent": 7.0
+   "progressPercent": 7
   },
   {
    "title": "暴民法",
@@ -165,7 +165,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/957/957085541.jpg",
    "readingStatus": "reading",
-   "progressPercent": 7.0
+   "progressPercent": 7
   },
   {
    "title": "長勝:靠運氣贏來的,憑實力也不會輸回去",
@@ -180,7 +180,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/626/626712976.jpg",
    "readingStatus": "reading",
-   "progressPercent": 6.0
+   "progressPercent": 6
   },
   {
    "title": "恆毅力",
@@ -195,7 +195,22 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/986/986398199.jpg",
    "readingStatus": "reading",
-   "progressPercent": 5.0
+   "progressPercent": 5
+  },
+  {
+   "title": "台灣經濟四百年",
+   "subtitle": "A 400-year history of Taiwanese economy",
+   "author": "吳聰敏",
+   "translator": "",
+   "publisher": "春山出版",
+   "publishDate": "2023-02-21",
+   "isbn": "9786267236123",
+   "category": "財經投資",
+   "format": "paper",
+   "platform": "",
+   "cover": "https://cdnec.sanmin.com.tw/product_images/626/626723612.jpg",
+   "readingStatus": "reading",
+   "progressPercent": 5
   },
   {
    "title": "智慧型手機知識碎片化時代的「閱讀力」最新技術大全:把現代病「無法集中」轉為個人智能,「輸入」與「輸出」最大化!",
@@ -210,7 +225,22 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/626/626709574.jpg",
    "readingStatus": "reading",
-   "progressPercent": 4.0
+   "progressPercent": 4
+  },
+  {
+   "title": "改變你想法的101篇文章",
+   "subtitle": "101 Essays That Will Change The Way You Think",
+   "author": "布莉安娜．魏斯特",
+   "translator": "朱浩一",
+   "publisher": "大田出版",
+   "publishDate": "2025-08-01",
+   "isbn": "9789861798882",
+   "category": "心理",
+   "format": "paper",
+   "platform": "",
+   "cover": "https://cdnec.sanmin.com.tw/product_images/986/986179888.jpg",
+   "readingStatus": "reading",
+   "progressPercent": 4
   },
   {
    "title": "養氣",
@@ -225,7 +255,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/986/986175549.jpg",
    "readingStatus": "reading",
-   "progressPercent": 3.0
+   "progressPercent": 3
   },
   {
    "title": "文學的40堂公開課:從神話到當代暢銷書",
@@ -240,7 +270,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/986/986489237.jpg",
    "readingStatus": "reading",
-   "progressPercent": 2.0
+   "progressPercent": 2
   },
   {
    "title": "慢速工作力:快時代的慢技術,3大原則擺脫倦怠、鍛造更高成就",
@@ -255,7 +285,7 @@
    "platform": "Kobo",
    "cover": "https://cdnec.sanmin.com.tw/product_images/626/626396915.jpg",
    "readingStatus": "reading",
-   "progressPercent": 1.0
+   "progressPercent": 1
   },
   {
    "title": "未來預演(二版):切斷情緒成癮神經鏈結,四週改變慣性腦迴路,換一個新未來",
@@ -3824,36 +3854,6 @@
    "format": "paper",
    "platform": "",
    "cover": "https://www.crown.com.tw/images/large/425115.jpg",
-   "readingStatus": "",
-   "progressPercent": null
-  },
-  {
-   "title": "改變你想法的101篇文章",
-   "subtitle": "101 Essays That Will Change The Way You Think",
-   "author": "布莉安娜．魏斯特",
-   "translator": "朱浩一",
-   "publisher": "大田出版",
-   "publishDate": "2025-08-01",
-   "isbn": "9789861798882",
-   "category": "心理",
-   "format": "paper",
-   "platform": "",
-   "cover": "https://cdnec.sanmin.com.tw/product_images/986/986179888.jpg",
-   "readingStatus": "",
-   "progressPercent": null
-  },
-  {
-   "title": "台灣經濟四百年",
-   "subtitle": "A 400-year history of Taiwanese economy",
-   "author": "吳聰敏",
-   "translator": "",
-   "publisher": "春山出版",
-   "publishDate": "2023-02-21",
-   "isbn": "9786267236123",
-   "category": "財經投資",
-   "format": "paper",
-   "platform": "",
-   "cover": "https://cdnec.sanmin.com.tw/product_images/626/626723612.jpg",
    "readingStatus": "",
    "progressPercent": null
   },
